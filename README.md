@@ -1,8 +1,6 @@
 # 🍳 AI Recipe Composer
 **with LangGraph + Spoonacular**
 
-🌐 **See the Live Application**: [https://ai-recipe-composer.vercel.app/](https://ai-recipe-composer.vercel.app/)
-
 > **Turn your pantry into chef-level recipes with AI. Paste your ingredients, set your preferences, and let our LangGraph agents compose recipes, nutrition, and a smart shopping list—all in one place.** ⚡
 
 
@@ -197,14 +195,6 @@ The AI analyzes your input, searches for recipes that match your ingredients and
 - **Vercel** - For frontend deployment
 - **LangGraph** - For AI orchestration
 - **shadcn/ui** - For beautiful components
-
----
-
-## 📞 Support
-
-- 📧 **Email**: support@ai-recipe-composer.com
-- 🐛 **Issues**: [GitHub Issues](https://github.com/derril-tech/ai-recipe-composer/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/derril-tech/ai-recipe-composer/discussions)
 
 ---
 
